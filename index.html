@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PetCare — товари для тварин та ветеринарні послуги</title>
+  <meta name="description" content="Корм, ліки, аксесуари для улюбленців з доставкою по всій Україні та онлайн-запис на консультацію до ветеринара.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Відкрити або закрити меню">
+    <div class="header__inner">
+      <a class="logo" href="#">
+        <svg class="logo__icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <ellipse cx="6.5" cy="12" rx="2.2" ry="3"/>
+          <ellipse cx="12" cy="6.5" rx="2.2" ry="3"/>
+          <ellipse cx="20" cy="6.5" rx="2.2" ry="3"/>
+          <ellipse cx="25.5" cy="12" rx="2.2" ry="3"/>
+          <path d="M16 13c-4 0-8 4.5-8 8.5 0 3 2.5 4.5 5 4 1-.2 2-.6 3-.6s2 .4 3 .6c2.5.5 5-1 5-4 0-4-4-8.5-8-8.5z"/>
+        </svg>
+        <span>PetCare</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#catalog">Каталог</a>
+        <a href="#products">Хіти продажів</a>
+        <a href="#reviews">Відгуки</a>
+        <a href="#about">Про нас</a>
+        <a href="#contact">Зв'язатись з нами</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" type="button" aria-label="Пошук">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.2-4.2"/></svg>
+        </button>
+        <button class="icon-btn" type="button" aria-label="Профіль">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.5 3-6 7-6s7 2.5 7 6z"/></svg>
+        </button>
+        <label class="icon-btn burger" for="nav-toggle">
+          <svg class="burger__open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 8h14M5 12h14M5 16h14"/></svg>
+          <svg class="burger__close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </label>
+        <button class="icon-btn icon-btn--cart" type="button" aria-label="Кошик">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 11H7L6 8z"/><path d="M9 8V6.5a3 3 0 016 0V8"/></svg>
+          <span class="badge">2</span>
+        </button>
+      </div>
+    </div>
+    <nav class="menu" aria-label="Меню сайту">
+      <div class="menu__inner">
+        <a href="#catalog">Каталог</a>
+        <a href="#products">Хіти продажів</a>
+        <a href="#reviews">Відгуки</a>
+        <a href="#about">Про нас</a>
+        <a href="#contact">Зв'язатись з нами</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero__text">
+        <h1>Все для здоров'я і щастя вашого улюбленця</h1>
+        <p>
+          <span class="only-desktop">Корм, ліки, аксесуари та консультації ветеринара — в одному місці, з доставкою по всій країні.</span>
+          <span class="only-mobile">Корм, ліки, аксесуари з доставкою по всій країні.</span>
+        </p>
+        <div class="hero__buttons">
+          <a class="btn btn--primary" href="#catalog">Перейти до каталогу</a>
+          <a class="btn btn--ghost" href="#contact">Записатись до ветеринара</a>
+        </div>
+      </div>
+
+      <div class="hero__slider">
+        <div class="slides">
+          <div class="slide">
+            <picture>
+              <source media="(max-width: 768px)" srcset="img/banner-first-order-mobile.webp" width="168" height="265">
+              <img src="img/banner-first-order.webp"
+                   alt="Знижка 15% на перше замовлення з промокодом PETCARE"
+                   width="320" height="324">
+            </picture>
+          </div>
+          <div class="slide">
+            <picture>
+              <source media="(max-width: 768px)" srcset="img/banner-free-delivery-mobile.webp" width="168" height="265">
+              <img src="img/banner-free-delivery.webp"
+                   alt="Безкоштовна доставка по всій країні від 800 гривень"
+                   width="320" height="324">
+            </picture>
+          </div>
+        </div>
+        <button class="arrow arrow--prev" type="button" aria-label="Назад">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4M10 6l-6 6 6 6"/></svg>
+        </button>
+        <button class="arrow arrow--next" type="button" aria-label="Далі">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+        </button>
+        <div class="dots">
+          <span class="dot dot--active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== КАТАЛОГ ===== -->
+    <section class="section catalog" id="catalog">
+      <h2>Каталог</h2>
+      <div class="catalog__list">
+
+        <a class="cat-card" href="#">
+          <span class="cat-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 12.5h6a3 3 0 0 1 3 3V20c0 5.5-2.8 8-6 8s-6-2.5-6-8v-4.5a3 3 0 0 1 3-3z"/>
+              <path d="M14 15.5c-2.5 0-3 2-3 3.5s.5 3 3 3"/>
+              <path d="M26 15.5c2.5 0 3 2 3 3.5s-.5 3-3 3"/>
+              <circle cx="20" cy="24.5" r="1.1"/>
+            </svg>
+          </span>
+          <span class="cat-card__title">Собачкам</span>
+        </a>
+
+        <a class="cat-card" href="#">
+          <span class="cat-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12.6 11.5l4.2 4.3q3.5-.8 7 0l4.2-4.3.6 9.5c.6 6.5-2.1 9-8.3 9s-8.9-2.5-8.3-9z"/>
+              <path d="M18.4 21.8l1.9 1.6 1.9-1.6"/>
+            </svg>
+          </span>
+          <span class="cat-card__title">Котикам</span>
+        </a>
+
+        <a class="cat-card" href="#">
+          <span class="cat-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 15.5C18 12 20.5 9.8 24 9.8h4.5c2 0 2.8 2 2.5 5.2-.4 4.5-3.5 7.5-7.5 7.8l-2.5.4-.6 6.6c-.2 1.4-1.5 1.6-2 .4L17 26.2l-1.2-3L11 22.4c-1.2-.3-1.2-.9 0-1.2l5.2-1.6c1.2-.6 1.8-2 1.8-4.1z"/>
+              <circle cx="25" cy="13.4" r=".5"/>
+            </svg>
+          </span>
+          <span class="cat-card__title">Рибкам</span>
+        </a>
+
+        <a class="cat-card" href="#">
+          <span class="cat-card__icon cat-card__icon--low">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="26" cy="11.2" r="4.4"/>
+              <path d="M30.2 9l7 4.8-7.3-.2"/>
+              <path d="M13.5 25.4c-.8-6 2.2-10 7-10.8M24.6 15.6c3 1.2 3.6 4.2 3.4 6.4v3.4H13.5"/>
+              <path d="M13.5 25.4l-5 5.4"/>
+            </svg>
+          </span>
+          <span class="cat-card__title">Птахам</span>
+        </a>
+
+        <a class="cat-card" href="#">
+          <span class="cat-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 12.6l2.2-3.8 2.4 3.6"/>
+              <path d="M18.6 12.4c.2 2-1.2 3 -.2 5.2 1 2 3.6 3.4 5 5.8 1 1.8.8 3.6 1.2 5"/>
+              <path d="M14 12.6c0 1.8 1.4 2.6 1.8 4.4.6 2.4 3.2 4.6 4.6 7 1 1.8.8 4 2 5.6 .8 1.2 3 1.4 5 .4 2.2-1.2 1.8-4.8 1.6-7.8L28.8 19c-.2-1.8-1.6-2.6-2.8-1.8"/>
+              <path d="M26.4 19.8V27c0 2.4-2 2.6-2.1 1.2"/>
+              <path d="M11.5 19.2h2.9M13.6 26.4l1.8-1.4M23 17.8l1.6 1.2"/>
+            </svg>
+          </span>
+          <span class="cat-card__title">Рептиліям</span>
+        </a>
+
+        <a class="cat-card" href="#">
+          <span class="cat-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M15.6 24c-.2-4 1.9-6.4 5.4-6.6 2-.1 4 .4 5.2 1.4 1.4.2 2.2 1.8 1.6 3.2l1.2 2c0 2.4-1.2 3.4-3 3.4H18c-1.4 0-2.4-1.4-2.4-3.4z"/>
+              <circle cx="24" cy="20.4" r="1.6"/>
+              <circle cx="26.6" cy="23.8" r=".45"/>
+              <path d="M15.8 23.6c-4.4-.6-5.2-5-3.4-8.6 1.4-2.8 5-5 7-2.8.8 1 .2 2-.8 1.8"/>
+            </svg>
+          </span>
+          <span class="cat-card__title">Гризунам</span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ===== ХІТИ ПРОДАЖІВ ===== -->
+    <section class="section products" id="products">
+      <h2>Хіти продажів</h2>
+      <div class="products__list">
+
+        <article class="product card">
+          <div class="product__img">
+            <img src="img/product-cat-food.webp" alt="Пакет сухого корму для котів" width="134" height="94" loading="lazy" decoding="async">
+          </div>
+          <div class="product__body">
+            <h3>Сухий корм для котів 3кг</h3>
+            <p class="product__cat">Корм</p>
+            <div class="product__bottom">
+              <span class="product__price">450 ₴</span>
+              <button class="add-btn" type="button" aria-label="Додати в кошик">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product card">
+          <div class="product__img">
+            <img src="img/product-dog-leash.webp" alt="Нейлоновий повідок із карабіном" width="134" height="94" loading="lazy" decoding="async">
+          </div>
+          <div class="product__body">
+            <h3>Повідок нейлоновий</h3>
+            <p class="product__cat">Аксесуари</p>
+            <div class="product__bottom">
+              <span class="product__price">220 ₴</span>
+              <button class="add-btn" type="button" aria-label="Додати в кошик">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product card">
+          <div class="product__img">
+            <img src="img/product-vitamins.webp" alt="Банка вітамінного комплексу для собак" width="134" height="94" loading="lazy" decoding="async">
+          </div>
+          <div class="product__body">
+            <h3>Вітамінний комплекс</h3>
+            <p class="product__cat">Ліки</p>
+            <div class="product__bottom">
+              <span class="product__price">180 ₴</span>
+              <button class="add-btn" type="button" aria-label="Додати в кошик">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product card">
+          <div class="product__img">
+            <img src="img/product-rubber-ball.webp" alt="Помаранчевий гумовий м’ячик" width="134" height="94" loading="lazy" decoding="async">
+          </div>
+          <div class="product__body">
+            <h3>М'ячик гумовий</h3>
+            <p class="product__cat">Іграшки</p>
+            <div class="product__bottom">
+              <span class="product__price">90 ₴</span>
+              <button class="add-btn" type="button" aria-label="Додати в кошик">+</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== БЛОК З ЦІНАМИ: три пакети ===== -->
+    <section class="section pricing" id="pricing">
+      <h2>Пакети ветеринарного догляду</h2>
+      <p class="pricing__lead">Оберіть пакет, а ми підготуємо візит. Передзвонимо протягом 15 хвилин у робочий час.</p>
+
+      <div class="pricing__list">
+
+        <article class="plan card">
+          <h3 class="plan__name">Базовий</h3>
+          <p class="plan__price">650 <span>₴</span></p>
+          <ul class="plan__list">
+            <li>Консультація ветеринара</li>
+            <li>Вакцинація</li>
+            <li>Поради щодо харчування</li>
+          </ul>
+          <a class="btn btn--ghost plan__btn" href="#contact" aria-label="Замовити пакет «Базовий»">Замовити пакет</a>
+        </article>
+
+        <article class="plan plan--featured card">
+          <span class="plan__badge">Найпопулярніший</span>
+          <h3 class="plan__name">Повний догляд</h3>
+          <p class="plan__price">1&nbsp;190 <span>₴</span></p>
+          <ul class="plan__list">
+            <li>Консультація ветеринара</li>
+            <li>Комплексна вакцинація</li>
+            <li>Чипування</li>
+            <li>Обробка від паразитів</li>
+          </ul>
+          <a class="btn btn--primary plan__btn" href="#contact" aria-label="Замовити пакет «Повний догляд»">Замовити пакет</a>
+        </article>
+
+        <article class="plan card">
+          <h3 class="plan__name">Все включено</h3>
+          <p class="plan__price">1&nbsp;690 <span>₴</span></p>
+          <ul class="plan__list">
+            <li>Консультація ветеринара</li>
+            <li>УЗД</li>
+            <li>Вакцинація й чипування</li>
+            <li>Обробка від паразитів</li>
+            <li>Повторний огляд безкоштовно</li>
+          </ul>
+          <a class="btn btn--ghost plan__btn" href="#contact" aria-label="Замовити пакет «Все включено»">Замовити пакет</a>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ===== ДВІ МЕДІЙНІ СЕКЦІЇ В ОДНОМУ РЯДУ ===== -->
+    <div class="section media">
+      <!-- ===== СЕКЦІЯ З ФОНОВИМ ЗОБРАЖЕННЯМ ===== -->
+      <section class="promo">
+        <div class="promo__inner">
+          <h2 class="promo__title">Запишіть улюбленця до ветеринара</h2>
+          <p class="promo__text">Працюємо щодня з 9:00 до 21:00, без вихідних.</p>
+          <a class="btn btn--light" href="#contact">Записатись</a>
+        </div>
+      </section>
+
+      <!-- ===== СЕКЦІЯ З ФОНОВИМ ВІДЕО ===== -->
+      <section class="hero-video">
+        <video class="hero-video__media"
+               src="video/petcare-bg.mp4"
+               poster="img/video-poster.jpg"
+               autoplay muted loop playsinline
+               aria-hidden="true"></video>
+
+        <div class="hero-video__inner">
+          <h2 class="hero-video__title">Турбота, яку відчуває ваш улюбленець</h2>
+          <p class="hero-video__text">Корм, ліки, аксесуари та поради ветеринара — з доставкою по всій країні.</p>
+          <a class="btn btn--light" href="#catalog">Перейти до каталогу</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===== ВІДГУКИ ===== -->
+    <section class="section reviews" id="reviews">
+      <h2>Відгуки</h2>
+      <div class="reviews__list">
+
+        <article class="review">
+          <div class="review__head">
+            <span class="avatar avatar--purple">ОК</span>
+            <div>
+              <p class="review__name">Олена К.</p>
+              <p class="review__role">Власниця кота</p>
+            </div>
+          </div>
+          <div class="stars">★★★★★</div>
+          <p class="review__text">Швидка доставка, кіт задоволений новим кормом.</p>
+        </article>
+
+        <article class="review">
+          <div class="review__head">
+            <span class="avatar avatar--dark">МЛ</span>
+            <div>
+              <p class="review__name">Максим Л.</p>
+              <p class="review__role">Власник собаки</p>
+            </div>
+          </div>
+          <div class="stars">★★★★★</div>
+          <p class="review__text">Порадили корм саме під алергію собаки, дуже вдячний.</p>
+        </article>
+
+        <article class="review">
+          <div class="review__head">
+            <span class="avatar avatar--green">МК</span>
+            <div>
+              <p class="review__name">Максим К.</p>
+              <p class="review__role">Власник гризуна</p>
+            </div>
+          </div>
+          <div class="stars">★★★★★</div>
+          <p class="review__text">Доставка вчасно, хом'ячок в захваті!!!</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== ПРО НАС + ФОРМА ===== -->
+    <section class="section about">
+      <div class="about__main">
+        <div class="about__info" id="about">
+          <h2>Про нас</h2>
+          <div class="about__card">
+  
+            <div class="feature">
+              <span class="feature__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+              </span>
+              <h3>Доставка за 24 години</h3>
+              <p>По всій країні, безкоштовно від 800 грн</p>
+            </div>
+  
+            <div class="feature">
+              <span class="feature__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3z"/></svg>
+              </span>
+              <h3>Гарантія якості</h3>
+              <p>Тільки сертифіковані виробники</p>
+            </div>
+  
+            <div class="feature">
+              <span class="feature__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M4 12h16"/></svg>
+              </span>
+              <h3>Консультація ветеринара</h3>
+              <p>Онлайн-підтримка щодня з 9 до 21</p>
+            </div>
+  
+            <div class="feature">
+              <span class="feature__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="5.5"/><path d="M13.5 9.5c-.4-.6-1-.8-1.5-.8-1 0-1.6.5-1.6 1.2 0 1.8 3.2.8 3.2 2.6 0 .7-.7 1.2-1.6 1.2-.6 0-1.2-.3-1.6-.9M12 7.8v1M12 14.5v1"/></svg>
+              </span>
+              <h3>Програма лояльності</h3>
+              <p>Бонуси за кожне замовлення</p>
+            </div>
+  
+          </div>
+        </div>
+
+        <div class="prices" id="prices">
+          <h2>Ціни на послуги</h2>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Таблиця цін на ветеринарні послуги">
+            <table class="price-table">
+              <caption>Ціни на ветеринарні послуги, актуальні з 1 листопада</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Послуга</th>
+                  <th scope="col">Тривалість</th>
+                  <th scope="col">Ціна</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Консультація ветеринара</th>
+                  <td>30 хв</td>
+                  <td>400 ₴</td>
+                </tr>
+                <tr>
+                  <th scope="row">Вакцинація</th>
+                  <td>20 хв</td>
+                  <td>350 ₴</td>
+                </tr>
+                <tr>
+                  <th scope="row">Чипування</th>
+                  <td>15 хв</td>
+                  <td>450 ₴</td>
+                </tr>
+                <tr>
+                  <th scope="row">УЗД</th>
+                  <td>40 хв</td>
+                  <td>700 ₴</td>
+                </tr>
+                <tr>
+                  <th scope="row">Обробка від паразитів</th>
+                  <td>20 хв</td>
+                  <td>250 ₴</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Форма запису до ветеринара.
+           action: замініть YOUR_FORM_ID на адресу з formspree.io (див. модуль 05, крок 5) -->
+      <form class="form contact" id="contact" action="https://formspree.io/f/YOUR_FORM_ID" method="post">
+
+        <h2 class="form__title">Зв’язатися з нами</h2>
+        <p class="form__lead">Запис до ветеринара. Передзвонимо протягом 15 хвилин у робочий час.</p>
+
+        <!-- Службові поля для сервісу-приймача: тема листа та пастка для спам-ботів -->
+        <input type="hidden" name="_subject" value="Заявка з сайту PetCare">
+        <input class="form__trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <fieldset class="form__group">
+          <legend class="form__legend">Ваші контакти</legend>
+
+          <label class="form__label" for="name">ПІБ</label>
+          <input class="form__field" type="text" id="name" name="name"
+                 placeholder="Олена Коваль" autocomplete="name" required>
+
+          <label class="form__label" for="email">Електронна пошта</label>
+          <input class="form__field" type="email" id="email" name="email"
+                 placeholder="name@gmail.com" autocomplete="email" required>
+
+          <label class="form__label" for="phone">Номер телефону</label>
+          <input class="form__field" type="tel" id="phone" name="phone"
+                 placeholder="+380 __ ___ __ __" autocomplete="tel"
+                 pattern="\+?[0-9]{10,13}"
+                 title="Введіть номер у форматі +380971234567" required>
+        </fieldset>
+
+        <fieldset class="form__group">
+          <legend class="form__legend">Про візит</legend>
+
+          <div class="form__row">
+            <div class="form__col">
+              <label class="form__label" for="pet">Улюбленець</label>
+              <select class="form__field" id="pet" name="pet" required>
+                <option value="">Оберіть тварину</option>
+                <option value="dog">Собака</option>
+                <option value="cat">Кіт</option>
+                <option value="fish">Рибки</option>
+                <option value="bird">Птах</option>
+                <option value="reptile">Рептилія</option>
+                <option value="rodent">Гризун</option>
+              </select>
+            </div>
+            <div class="form__col">
+              <label class="form__label" for="date">Бажана дата</label>
+              <input class="form__field" type="date" id="date" name="date">
+            </div>
+          </div>
+
+          <label class="form__label" for="note">Коментар</label>
+          <textarea class="form__field" id="note" name="note" rows="3"
+                    minlength="10" maxlength="500"
+                    placeholder="Опишіть, що турбує улюбленця"></textarea>
+        </fieldset>
+
+        <fieldset class="form__group">
+          <legend class="form__legend">Як з вами зв'язатися</legend>
+          <div class="form__choices">
+            <div class="form__choice">
+              <input type="radio" id="contact-call" name="contact_method" value="call" checked>
+              <label for="contact-call">Подзвонити</label>
+            </div>
+            <div class="form__choice">
+              <input type="radio" id="contact-chat" name="contact_method" value="chat">
+              <label for="contact-chat">Написати в месенджер</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="form__choice form__agree">
+          <input type="checkbox" id="agree" name="agree" required>
+          <label for="agree">Погоджуюсь на обробку персональних даних</label>
+        </div>
+
+        <button class="btn btn--primary form__submit" type="submit">Зв'язатися</button>
+
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="logo logo--light" href="#">
+          <svg class="logo__icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <ellipse cx="6.5" cy="12" rx="2.2" ry="3"/>
+            <ellipse cx="12" cy="6.5" rx="2.2" ry="3"/>
+            <ellipse cx="20" cy="6.5" rx="2.2" ry="3"/>
+            <ellipse cx="25.5" cy="12" rx="2.2" ry="3"/>
+            <path d="M16 13c-4 0-8 4.5-8 8.5 0 3 2.5 4.5 5 4 1-.2 2-.6 3-.6s2 .4 3 .6c2.5.5 5-1 5-4 0-4-4-8.5-8-8.5z"/>
+          </svg>
+          <span>PetCare</span>
+        </a>
+        <address>
+          <p>вул. Зелена, 12, Львів</p>
+          <p>+380 67 000 00 00</p>
+          <p>Пн–Нд: 9:00–21:00</p>
+        </address>
+      </div>
+
+      <div class="footer__social">
+        <h4>Ми в соцмережах</h4>
+        <a href="#">Instagram <span class="social-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></span></a>
+        <a href="#">Facebook <span class="social-dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M13.2 19v-6.2h2.1l.4-2.5h-2.5V8.9c0-.8.3-1.3 1.4-1.3h1.2V5.4c-.3 0-1-.1-1.9-.1-2 0-3.3 1.2-3.3 3.4v1.8H8.5v2.5h2.1V19z" fill="#1b1f23"/></svg></span></a>
+        <a href="#">Telegram <span class="social-dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M5.8 11.7l11.1-4.3c.5-.2 1 .1.8.9l-1.9 8.9c-.1.6-.5.8-1 .5l-2.8-2.1-1.4 1.3c-.2.2-.3.3-.6.3l.2-2.9 5.2-4.7c.2-.2 0-.3-.3-.1l-6.4 4-2.8-.9c-.6-.2-.6-.6.1-.9z" fill="#1b1f23"/></svg></span></a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2026 PetCare. Усі права захищені.<span class="footer__extra"> · Політика конфіденційності · Публічна оферта</span></p>
+      <a href="#">Політика конфіденційності</a>
+    </div>
+  </footer>
+
+  <!-- Єдиний скрипт: закриває бургер-меню після кліку по посиланню.
+       Відкриття меню працює без JavaScript (чекбокс + label). -->
+  <script>
+    var toggle = document.getElementById('nav-toggle');
+    document.querySelectorAll('.menu a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        toggle.checked = false;
+      });
+    });
+  </script>
+
+</body>
+</html>
